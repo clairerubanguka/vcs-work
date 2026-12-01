@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Team Promotion</h2>
+
+Wins: <input type="number" id="wins">
+<br><br>
+
+Marks: <input type="number" id="marks">
+<br><br>
+
+<button onclick="check()">Check Promotion</button>
+
+<p id="result"></p>
+
+<script>
+function check() {
+
+    let wins = Number(document.getElementById("wins").value);
+    let marks = Number(document.getElementById("marks").value);
+
+    if (wins >= 15 == marks >= 60) {
+        document.getElementById("result").innerHTML =
+        "Team is promoted to Division 1";
+    } 
+    else {
+        document.getElementById("result").innerHTML =
+        "Team is not promoted";
+    }
+
+}
+</script>
+
+</body>
+</html>
+  
+</body>
+</html>
