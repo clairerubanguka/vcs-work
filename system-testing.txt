@@ -1,0 +1,11 @@
+SYSTEM TESTING
+
+The system is being tested after the proposed bug fix.
+
+The development team checks the affected sections
+to ensure that they work correctly.
+
+The team also checks that the previous errors
+do not happen again.
+
+The goal is to improve system stability.
